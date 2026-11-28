@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test1(failed)">
+    <parameter name="browser" value="chrome"/>
+    <parameter name="url" value="https://demowebshop.tricentis.com/"/>
+    <classes>
+      <class name="ddt.SameButDifferent">
+        <methods>
+          <include name="singleData"/>
+          <include name="logout"/>
+          <include name="multiple"/>
+          <include name="login"/>
+          <include name="precondition"/>
+          <include name="postcondition"/>
+        </methods>
+      </class> <!-- ddt.SameButDifferent -->
+    </classes>
+  </test> <!-- Test1(failed) -->
+</suite> <!-- Failed suite [Suite] -->
